@@ -45,7 +45,7 @@ Exploring       Rust • Bitcoin • Lightning Network
 | 🔐 **TrustLock** 🥈 *EAG Hackathon 2026* | Ethereum escrow platform — lock funds in smart contracts until agreed conditions are met. No middlemen. | `React` `Solidity` `Ethers.js` `Sepolia` | [Demo ↗](https://trust-lock-seven.vercel.app/) |
 | 🤖 **Lumina** | AI support app with a modern conversational interface, typing indicators and response regeneration | `React` `TypeScript` `Vite` `AI` | [App ↗](https://lumina-help.vercel.app/) |
 | 📊 **TradeLens** | Finance platform with interactive dashboards and data visualization tools | `React` `TypeScript` `Supabase` | [Demo ↗](https://trade-lens-finance.vercel.app/) |
-| 💊 **Klavora** | Centralized pharmacy inventory and workflow management system | `React` `Node.js` `Prisma` `PostgreSQL` | [App ↗](https://klavora.vercel.app/) |
+| 💊 **Klavora** | Centralized pharmacy inventory and workflow management system | `React` `Node.js` `Prisma` `PostgreSQL` | [App ↗](https://klavora.store/) |
 | 🍽️ **Platera** | Restaurant operations platform — menus, orders and day-to-day workflows | `React` `TypeScript` `Supabase` | — |
 | 🌱 **Verdis** | Climate-smart agriculture platform with tools for farming decisions and insights | `React` `TypeScript` `Tailwind CSS` | [App ↗](https://verdis-tan.vercel.app/) |
 
