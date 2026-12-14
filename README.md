@@ -42,6 +42,8 @@ Exploring       Rust • Bitcoin • Lightning Network
 
 | Project | Description | Stack | Live |
 |---|---|---|---|
+| **PayProof**<br />*In development* | Solana-powered payment verification and merchant billing platform for businesses, creators and developers, with an initial focus on emerging digital economies and Africa. | `Next.js` `TypeScript` `Solana` `Supabase` | — |
+| **TrustLock, WeWire Edition** | A version of TrustLock built on the WeWire sandbox rather than direct smart contract tooling, delivered as a backend-as-a-service (BaaS) with broader platform capabilities. | `WeWire Sandbox` `BaaS` | [App ↗](https://trustlockhq.vercel.app/) |
 | 🔐 **TrustLock** 🥈 *EAG Hackathon 2026* | Ethereum escrow platform — lock funds in smart contracts until agreed conditions are met. No middlemen. | `React` `Solidity` `Ethers.js` `Sepolia` | [Demo ↗](https://trust-lock-seven.vercel.app/) |
 | 🤖 **Lumina** | AI support app with a modern conversational interface, typing indicators and response regeneration | `React` `TypeScript` `Vite` `AI` | [App ↗](https://lumina-help.vercel.app/) |
 | 📊 **TradeLens** | Finance platform with interactive dashboards and data visualization tools | `React` `TypeScript` `Supabase` | [Demo ↗](https://trade-lens-finance.vercel.app/) |
